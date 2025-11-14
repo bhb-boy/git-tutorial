@@ -137,7 +137,7 @@ Auf [github.com](https://github.com/) gesschaut ist im `main` branch die Datei `
 | 12 | `git push -u origin feature-1` | Das gemergte `feature-1` branch wird nach github gepushed |
 
 <br>
-<br>
+
 #### Hübsche Shortcuts
 
 | Shortcut | Bedeutung | 
